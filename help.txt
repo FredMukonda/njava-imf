@@ -1,0 +1,10 @@
+    (IMF data: package njava.imf, free, no key, needs internet the first time)
+    IMF.indicators()                                        the ready-made indicators
+    Table t = IMF.get("Zambia, neighbours", "growth inflation public_debt", "2005", "2028")   years, with IMF projections
+    Table m = IMF.get("ZMB ZAF", "inflation exchange_rate", "M", "2015", "today")             "M" or "Q"
+    IMF.plot(t, "growth")   IMF.country(t, "ZMB")   IMF.wide(t, "growth")   IMF.complete(m)
+    IMF.outlook("Zambia", "growth")                         how the IMF's projection changed between its reports
+    IMF.commodity("copper cobalt oil", "M", "2000", "")     world prices; IMF.commodities() lists them
+    IMF.partners("Zambia", "exports")   IMF.trade("Zambia", "China, DR Congo", "exports", "2000", "")
+    IMF.search("interest rate")   IMF.info("MFS_IR", "Zambia")   IMF.codes("MFS_IR", "INDICATOR", "lending")
+    Table q = IMF.query("CPI", "COUNTRY=ZMB COICOP_1999=CP01 TYPE_OF_TRANSFORMATION=IX FREQUENCY=M", "2015", "")   any dataset

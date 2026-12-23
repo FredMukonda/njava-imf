@@ -1,0 +1,9 @@
+Package: imf
+Version: 1.0.0
+Title: IMF data: World Economic Outlook, prices, exchange rates, trade, commodities and any other IMF dataset
+Description: Reads the IMF's data portal (api.imf.org, free, no key) into tables. Ready-made indicators by name (growth, inflation, public debt, exchange rates, reserves, interest rates and more), the World Economic Outlook and its earlier editions, commodity prices, trade by partner, and a search and query for every other IMF dataset.
+Author: NJava project
+NJava: >= 2.0.0
+Depends: 
+Main: njava.imf.IMF
+URL: https://github.com/FredMukonda/njava-imf
